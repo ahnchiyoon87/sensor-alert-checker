@@ -28,3 +28,4 @@ if max_temperature is not None:
     print(f"최고 온도: {max_time} {max_temperature}도")
 else:
     print("최고 온도: 없음")
+print(f"({THRESHOLD}도를 넘은 기록만 셌습니다)")
