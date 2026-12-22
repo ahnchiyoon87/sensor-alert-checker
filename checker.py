@@ -13,7 +13,7 @@ with open("sensor_log.csv", newline="", encoding="utf-8") as file:
         if max_temperature is None or temperature > max_temperature:
             max_temperature = temperature
             max_time = row["시간"]
-        if temperature > THRESHOLD:
+        if temperature >= THRESHOLD:
             exceeded.append(row)
 
 print(f"기준값({THRESHOLD}도) 초과 기록:")
@@ -28,3 +28,4 @@ if max_temperature is not None:
     print(f"최고 온도: {max_time} {max_temperature}도")
 else:
     print("최고 온도: 없음")
+print(f"({THRESHOLD}도를 넘은 기록만 셌습니다)")
